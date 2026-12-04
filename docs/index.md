@@ -23,7 +23,6 @@
 ??? abstract "UT04 - Consulta de la información de sistemas ERP-CRM · 1 actividad"
 
 	- [UT04-A1 - Exploracion de tablas, consultas y vistas en Odoo](practicas/ut04-consulta-de-la-informacion-e-implantacion-de-sistemas-ERP-CRM-en-una-empresa/ut04-a1- exploracion-de tablas-consultas-y-vistas-en-odoo.md) · [Descargar PDF](practicas/ut04-consulta-de-la-informacion-e-implantacion-de-sistemas-ERP-CRM-en-una-empresa/ut04-a1- exploracion-de tablas-consultas-y-vistas-en-odoo.pdf)
-	- [UT04-A2 - Personalización de formularios en Odoo](practicas/ut04-consulta-de-la-informacion-e-implantacion-de-sistemas-ERP-CRM-en-una-empresa/ut04-a2-personalizacion-de-formularios-en-odoo.md) · [Descargar PDF](practicas/ut04-consulta-de-la-informacion-e-implantacion-de-sistemas-ERP-CRM-en-una-empresa/ut04-a2-personalizacion-de-formularios-en-odoo.pdf)
 
 ??? abstract "UT05 - Desarrollo de componentes para un sistema ERP-CRM · 2 actividades"
 
