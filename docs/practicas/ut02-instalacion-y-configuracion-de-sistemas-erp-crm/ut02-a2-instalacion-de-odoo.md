@@ -2,7 +2,7 @@
 
 <a class="md-button md-button--primary" href="ut02-a2-instalacion-de-odoo.pdf">&#x2B07; Descargar pr&aacute;ctica en PDF</a>
 
- ## 1. Resultado de aprendizaje, contenido y criterios de evaluación
+## 1. Resultado de aprendizaje, contenido y criterios de evaluación
 
 ### Resultado de aprendizaje
 RA2. Implanta sistemas ERP-CRM interpretando la documentación técnica e identificando las diferentes opciones y módulos. 
@@ -90,7 +90,7 @@ El objetivo es instalar y verificar el ERP comprobando su funcionamiento en dos 
 
     - **Idioma:** Selecciona *Español* y pulsa *Continuar*.
 
-    - **Disposición del teclado:** Selecciona *Español* y prueba escribir símbolos como **@** o **\#** en la casilla de comprobación.
+    - **Disposición del teclado:** Selecciona *Español* y prueba escribir símbolos como `@` o `#` en la casilla de comprobación.
 
     - **Códecs multimedia:** Marca la casilla *Instalar códecs multimedia* y pulsa *Continuar*.
 
@@ -160,13 +160,17 @@ Siguiendo las recomendaciones de la [Documentación Oficial de Odoo sobre paquet
 
 #### Paso 1: Instalación del motor de base de datos
 
-* *sudo apt install -y postgresql**
+```bash
+sudo apt install -y postgresql
+```
 
 #### Paso 2: Verificación del servicio
 
-* *sudo systemctl status postgresql**
+```bash
+sudo systemctl status postgresql
+```
 
-* Asegúrate de que aparece en estado *active (running)*. Presiona *q* para salir.*
+* Asegúrate de que aparece en estado *active (running)*. Presiona *q* para salir.
 
 ### FASE 4: Instalación de Odoo
 
@@ -176,7 +180,9 @@ Aplicaremos la **instalación por paquete (.deb)** utilizando el repositorio ofi
 
 Odoo requiere el motor *wkhtmltopdf* para exportar informes e impresiones a formato PDF.
 
-* *sudo apt install -y wkhtmltopdf**
+```bash
+sudo apt install -y wkhtmltopdf
+```
 
 #### Paso 2: Configuración del repositorio oficial e instalación de Odoo
 
@@ -211,7 +217,9 @@ En las instalaciones por paquete **.deb**, el archivo de configuración se crea 
 
 1.  En la terminal, abre el archivo con el editor de texto **nano** ejecutando:
 
-** sudo nano /etc/odoo/odoo.conf**
+```bash
+sudo nano /etc/odoo/odoo.conf
+```
 
 1.  *(Escribe tu contraseña de Linux Mint y pulsa *Enter*).*
 
@@ -239,7 +247,7 @@ En las instalaciones por paquete **.deb**, el archivo de configuración se crea 
 
     - *Ejemplo final de la línea:* **admin_passwd = ClaveMaestraOdoo2026**
 
-1.  **Guardar y salir del editor ******nano******:**
+1.  **Guardar y salir del editor nano:**
 
     - Pulsa la combinación de teclas **Ctrl + O** y luego la tecla **Enter** (esto guarda los cambios).
     - Pulsa la combinación de teclas **Ctrl + X** (esto cierra el editor y te devuelve a la terminal).
@@ -254,9 +262,9 @@ Cada vez que modificas el archivo **odoo.conf**, debes reiniciar el servicio par
 
 3.  ¿Qué debes ver en pantalla?
 
-    - Busca una línea que ponga ****Active: active (running)**** (suele aparecer con un punto verde).
+    - Busca una línea que ponga **Active: active (running)** (suele aparecer con un punto verde).
     - Si aparece **active (running)**, ¡todo va perfecto!
-    - Para salir de la pantalla de estado y volver a la terminal, pulsa la tecla ****q****.
+    - Para salir de la pantalla de estado y volver a la terminal, pulsa la tecla **q**.
 
 4.  *(Opcional)* Asegúrate de que Odoo se inicie automáticamente cada vez que enciendas la máquina virtual: **sudo systemctl enable odoo**
 
@@ -269,7 +277,7 @@ Odoo utiliza por defecto el puerto **8069**.
 2.  En la barra de direcciones de arriba, escribe una de estas dos opciones y pulsa **Enter**:
 
     - Si estás en el navegador **de la máquina virtual**: **http://localhost:8069**
-    - Si estás en el navegador **de tu PC real**: **http://TU_DIRECCION_IP:8069** *(reemplaza *TU_DIRECCION_IP* por la que anotaste en el Paso 1, ej: *\[http://192.168.1.45:8069\](**[**http://192.168.1.45:8069**](http://192.168.1.45:8069/)**)*)*.
+    - Si estás en el navegador **de tu PC real**: `http://TU_DIRECCION_IP:8069` *(reemplaza `TU_DIRECCION_IP` por la que anotaste en el Paso 1; ej.: `http://192.168.1.45:8069`)*.
 
 ## Paso Final: Creación de la Base de Datos Inicial
 
@@ -316,7 +324,6 @@ Cuando termine el proceso, el sistema te redirigirá automáticamente al **Panel
 | Fase 5: Configuración y Puesta en Marcha                    | Identifica la IP del servidor, modifica la clave maestra en **odoo.conf**, reinicia el servicio, habilita el autoarranque (**enable**) y verifica el estado *active (running)*. (2 puntos)                                                                                          | Modifica la clave maestra y reinicia el servicio correctamente, pero no configura el autoarranque o no identifica la IP de la VM. (1,4 puntos)                                                             | Modifica la configuración pero no logra reiniciar o verificar el servicio Odoo adecuadamente desde la terminal. (1 puntos)                                                      | No modifica la contraseña maestra en **odoo.conf** o el servicio Odoo no llega a ejecutarse. (0 puntos)        |
 | Fase 6: Verificación de Modalidades y Creación de BD        | Comprueba el acceso monopuesto (**localhost:8069**) y cliente/servidor (**IP:8069**), y crea la BD inicial con datos demo, idioma español y clave maestra validada. (1,25 puntos)                                                                                                   | Accede a Odoo y crea la base de datos correctamente, pero solo verifica una de las dos modalidades de acceso (monopuesto o red). (0,88 puntos)                                                             | Accede a la interfaz web de Odoo pero no completa la creación de la base de datos inicial o no incluye datos de prueba. (0,63 puntos)                                           | No logra acceder a la interfaz web de Odoo por el puerto 8069 ni desplegar la base de datos. (0 puntos)        |
 | b\) Realiza diferentes tipos de instalaciones               | Completa y verifica las modalidades monopuesto y cliente/servidor, distinguiendo sus componentes y aportando evidencias funcionales claras de ambas. (1,25 puntos)                                                                                                                  | Completa ambas modalidades con funcionamiento correcto, pero la documentación o alguna comprobación es parcial. (0,88 puntos)                                                                              | Solo una modalidad queda operativa o la segunda no se diferencia/verifica suficientemente. (0,63 puntos)                                                                        | No completa una instalación funcional ni evidencia dos modalidades de instalación. (0 puntos)                  |
-
 
 Penalización por retraso:
 
