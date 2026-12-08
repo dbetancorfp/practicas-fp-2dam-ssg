@@ -55,6 +55,8 @@ header svg, header svg * { color: #fffaf0 !important; stroke: #fffaf0 !important
 .md-typeset details.abstract { background: #e4f0ed; }
 .md-nav__title { background: #244d4d; color: #fffaf0; }
 .md-nav__title .md-nav__button, .md-nav__title a { color: #fffaf0 !important; }
+/* Índice lateral (tabla de contenidos): mismo fondo que la página, texto en el verde de los títulos. */
+.md-nav--secondary .md-nav__title { background: #fbf7ef; color: #244d4d; box-shadow: 0 0 .4rem .4rem #fbf7ef; }
 /* Modo oscuro: ligado al selector de paleta de Zensical (scheme = "slate"). */
 :root > [data-md-color-scheme="slate"] {
   --md-default-bg-color: #1a2626;
@@ -65,6 +67,7 @@ header svg, header svg * { color: #fffaf0 !important; stroke: #fffaf0 !important
 body[data-md-color-scheme="slate"], [data-md-color-scheme="slate"] .md-main { background: #1a2626; }
 [data-md-color-scheme="slate"] .md-typeset h1, [data-md-color-scheme="slate"] .md-typeset h2 { color: #f5dec1; }
 [data-md-color-scheme="slate"] .md-typeset a { color: #f0b48a; }
+[data-md-color-scheme="slate"] .md-nav--secondary .md-nav__title { background: #1a2626; color: #f5dec1; box-shadow: 0 0 .4rem .4rem #1a2626; }
 [data-md-color-scheme="slate"] .md-typeset a:hover { color: #f5dec1; }
 [data-md-color-scheme="slate"] .md-typeset .md-button { border-color: #e39a6f; color: #f0b48a; }
 [data-md-color-scheme="slate"] .md-typeset .md-button--primary { background: #a9522c; border-color: #a9522c; color: #fffaf0; }
