@@ -1,5 +1,7 @@
 # UT04-A2 - Club RetroByte: adaptación integral de Odoo (formulario, procedimiento de servidor, informe, dashboard e integración)
 
+<a class="md-button md-button--primary" href="ut04-a2-formulario-informe-y-dashboard.pdf">&#x2B07; Descargar pr&aacute;ctica en PDF</a>
+
 ## 1. Resultado de aprendizaje, contenido y criterios de evaluación
 
 ### Resultado de aprendizaje
