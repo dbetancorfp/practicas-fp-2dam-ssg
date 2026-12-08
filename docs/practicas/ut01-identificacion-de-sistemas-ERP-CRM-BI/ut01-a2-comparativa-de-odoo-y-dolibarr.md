@@ -1,5 +1,7 @@
 # UT01-A2 - Comparativa de Odoo y Dolibarr
 
+<a class="md-button md-button--primary" href="ut01-a2-comparativa-de-odoo-y-dolibarr.pdf">&#x2B07; Descargar pr&aacute;ctica en PDF</a>
+
 ## 1. Resultado de aprendizaje, contenido y criterios de evaluación
 
 ### Resultado de aprendizaje

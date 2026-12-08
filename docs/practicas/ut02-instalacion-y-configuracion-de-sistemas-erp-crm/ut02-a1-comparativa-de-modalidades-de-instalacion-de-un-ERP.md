@@ -1,5 +1,7 @@
 # UT02-A1 - Comparativa de modalidades de instalación de un ERP
 
+<a class="md-button md-button--primary" href="ut02-a1-comparativa-de-modalidades-de-instalacion-de-un-ERP.pdf">&#x2B07; Descargar pr&aacute;ctica en PDF</a>
+
 ## 1. Resultado de aprendizaje, contenido y criterios de evaluación
 
 ### Resultado de aprendizaje

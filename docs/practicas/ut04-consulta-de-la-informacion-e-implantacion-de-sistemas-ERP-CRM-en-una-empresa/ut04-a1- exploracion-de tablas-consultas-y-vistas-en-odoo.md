@@ -1,5 +1,7 @@
 # UT04-A1 - Exploración de tablas, consultas y vistas en Odoo
 
+<a class="md-button md-button--primary" href="ut04-a1-%20exploracion-de%20tablas-consultas-y-vistas-en-odoo.pdf">&#x2B07; Descargar pr&aacute;ctica en PDF</a>
+
 ## 1. Resultado de aprendizaje, contenido y criterios de evaluación
 
 ### Resultado de aprendizaje

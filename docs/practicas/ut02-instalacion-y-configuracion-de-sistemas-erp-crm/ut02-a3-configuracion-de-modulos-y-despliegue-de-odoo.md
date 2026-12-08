@@ -1,5 +1,7 @@
 # UT02-A3 - Configuración de módulos y despliegue de Odoo adaptado a distintos supuestos empresariales
 
+<a class="md-button md-button--primary" href="ut02-a3-configuracion-de-modulos-y-despliegue-de-odoo.pdf">&#x2B07; Descargar pr&aacute;ctica en PDF</a>
+
 ## 1. Resultado de aprendizaje, contenido y criterios de evaluación
 
 ### Resultado de aprendizaje

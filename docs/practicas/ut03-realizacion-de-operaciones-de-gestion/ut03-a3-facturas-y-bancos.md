@@ -1,5 +1,7 @@
 # UT03-A3 - Facturas y Bancos (Odoo 17)
 
+<a class="md-button md-button--primary" href="ut03-a3-facturas-y-bancos.pdf">&#x2B07; Descargar pr&aacute;ctica en PDF</a>
+
 ## 1. Resultado de aprendizaje, contenido y criterios de evaluación
 
 ### Resultado de aprendizaje
