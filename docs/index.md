@@ -23,6 +23,7 @@
 ??? abstract "UT04 - Consulta de la información de sistemas ERP-CRM · 1 actividad"
 
 	- [UT04-A1 - Exploracion de tablas, consultas y vistas en Odoo](practicas/ut04-consulta-de-la-informacion-e-implantacion-de-sistemas-ERP-CRM-en-una-empresa/ut04-a1- exploracion-de tablas-consultas-y-vistas-en-odoo.md) · [Descargar PDF](practicas/ut04-consulta-de-la-informacion-e-implantacion-de-sistemas-ERP-CRM-en-una-empresa/ut04-a1- exploracion-de tablas-consultas-y-vistas-en-odoo.pdf)
+	- [UT04-A1 - Club RetroByte: adaptación integral de Odoo (formulario, procedimiento de servidor, informe, dashboard e integración)](practicas/ut04-consulta-de-la-informacion-e-implantacion-de-sistemas-ERP-CRM-en-una-empresa/ut04-a2-formulario-informe-y-dashboard.md)· [Descargar PDF](practicas/ut04-consulta-de-la-informacion-e-implantacion-de-sistemas-ERP-CRM-en-una-empresa/ut04-a2-formulario-informe-y-dashboard.pdf)	
 
 ??? abstract "UT05 - Desarrollo de componentes para un sistema ERP-CRM · 2 actividades"
 
